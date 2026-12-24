@@ -1,0 +1,131 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #2b3a42;
+    background-color: #f4f9fb;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+}
+
+/* Headings */
+h1 {
+    font-size: 2.6rem;
+    color: #0b6e99;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+    color: #0b6e99;
+    border-bottom: 3px solid #f2a541;
+    padding-bottom: 0.3rem;
+    margin: 2.5rem 0 1rem;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+}
+
+h1+p {
+    text-align: center;
+    color: #52656f;
+}
+
+/* Packages list */
+ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+ul li {
+    flex: 1 1 200px;
+}
+
+ul a {
+    display: block;
+    text-align: center;
+    padding: 0.9rem 1rem;
+    background-color: #0b6e99;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+ul a:hover,
+ul a:focus {
+    background-color: #f2a541;
+    color: #1c2a31;
+    transform: translateY(-2px);
+}
+
+/* Itineraries */
+figure {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    margin-bottom: 1.5rem;
+}
+
+figure a {
+    display: block;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+figure a:hover img {
+    transform: scale(1.03);
+}
+
+figure a {
+    overflow: hidden;
+}
+
+figcaption {
+    padding: 0.9rem 1rem;
+    font-size: 1rem;
+    color: #52656f;
+    text-align: center;
+}
+
+/* Larger screens: show itineraries in a row */
+@media (min-width: 700px) {
+    h2+figure {
+        margin-top: 1rem;
+    }
+
+    body {
+        padding: 3rem 2rem;
+    }
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+}
